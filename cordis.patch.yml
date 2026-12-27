@@ -1,0 +1,11 @@
+- insert:
+    - id: workspace-trio
+      name: dsh-workspace-trio
+      config:
+        enabled: true
+        language: zh
+        folders:
+          deliverables: 交付物
+          backups: 备份
+          temp: 临时
+        exclude: []

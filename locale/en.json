@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace trio",
+    "description": "On the first local access to a workspace, adds Deliverables, Backups, and Temp folders and tells the agent what belongs in each: finished outputs, originals before important edits, and scratch files. It creates missing folders only, never reads or changes existing files, and skips remote directories and remote sessions. Disable it, rename folders, or exclude directories in the config."
+  }
+}

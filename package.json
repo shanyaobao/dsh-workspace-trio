@@ -1,0 +1,54 @@
+{
+  "name": "dsh-workspace-trio",
+  "version": "0.1.0",
+  "description": "Automatically prepares Deliverables, Backups, and Temp folders in each workspace, with built-in rules that teach the agent what goes where.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/run.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "workspace",
+    "deliverables",
+    "backup",
+    "temp",
+    "files"
+  ],
+  "license": "MIT",
+  "author": "shanyaobao",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shanyaobao/dsh-workspace-trio.git"
+  },
+  "homepage": "https://github.com/shanyaobao/dsh-workspace-trio#readme",
+  "bugs": {
+    "url": "https://github.com/shanyaobao/dsh-workspace-trio/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

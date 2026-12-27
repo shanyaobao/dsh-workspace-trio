@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="trio-folder-blue" x1="7" y1="8" x2="29" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#trio-folder-blue)">
+    <path opacity="0.38" transform="translate(11.25 3.5)" d="M0 3.2C0 1.87 1.07 0.8 2.4 0.8H6.15L8.15 2.8H15.6C16.93 2.8 18 3.87 18 5.2V13.3C18 14.63 16.93 15.7 15.6 15.7H2.4C1.07 15.7 0 14.63 0 13.3Z"/>
+    <path opacity="0.64" transform="translate(8.25 6.5)" d="M0 3.2C0 1.87 1.07 0.8 2.4 0.8H6.15L8.15 2.8H15.6C16.93 2.8 18 3.87 18 5.2V13.3C18 14.63 16.93 15.7 15.6 15.7H2.4C1.07 15.7 0 14.63 0 13.3Z"/>
+    <path transform="translate(5.25 9.5)" d="M0 3.2C0 1.87 1.07 0.8 2.4 0.8H6.15L8.15 2.8H15.6C16.93 2.8 18 3.87 18 5.2V13.3C18 14.63 16.93 15.7 15.6 15.7H2.4C1.07 15.7 0 14.63 0 13.3Z"/>
+  </g>
+</svg>
