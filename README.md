@@ -78,7 +78,8 @@ config:
 
 ## Verification and compatibility
 
-- Verified in this checkout against DSH **0.3.0-rc.4** on Windows, Node 24; declares `engines.dsh: ^0.3.0-rc.4` and `engines.node: >=22`.
+- Verified on Windows with Node 24 against both DSH **0.3.0-rc.4** and **0.4.0-rc.1**; declares `engines.dsh: ^0.3.0-rc.4 || ^0.4.0-rc.1` and `engines.node: >=22`.
+- Version 0.1.1 only widens the host compatibility declaration; its runtime code is identical to 0.1.0. If DSH reports that the plugin is incompatible after an update, upgrade to 0.1.1.
 - Path handling uses Node's platform-aware path functions and Windows device-name validation. Windows is the tested platform; macOS and Linux are not yet verified.
 - The host integration uses the public working-directory/gate event `working-directory/access` and the host `systemPrompt.section` contribution. These APIs can change in a future DSH release; if so, the bundle row reports a load failure rather than silently writing outside the workspace.
 - Unit tests cover config validation, folder creation, existing-file preservation, conflict and partial failure behavior, caching, concurrency, remote/home/root/excluded cases, and prompt wording.

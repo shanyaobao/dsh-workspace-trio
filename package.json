@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-trio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Automatically prepares Deliverables, Backups, and Temp folders in each workspace, with built-in rules that teach the agent what goes where.",
   "type": "module",
   "exports": {
@@ -44,7 +44,7 @@
   },
   "engines": {
     "node": ">=22",
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

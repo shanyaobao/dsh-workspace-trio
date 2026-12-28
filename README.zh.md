@@ -78,7 +78,8 @@ config:
 
 ## 验证与兼容性
 
-- 已在当前开发环境验证：Windows、DSH **0.3.0-rc.4**、Node 24；声明 `engines.dsh: ^0.3.0-rc.4`、`engines.node: >=22`。
+- 已在 Windows、Node 24 上实际验证 DSH **0.3.0-rc.4** 与 **0.4.0-rc.1**；声明 `engines.dsh: ^0.3.0-rc.4 || ^0.4.0-rc.1`、`engines.node: >=22`。
+- 0.1.1 只放宽宿主的兼容版本声明，运行时代码与 0.1.0 相同；如果升级 DSH 后界面提示“与当前 DSH 版本不兼容”，请升级到 0.1.1。
 - 路径处理使用 Node 的平台感知函数和 Windows 设备名校验；目前只在 Windows 上验证，macOS/Linux 尚未实测。
 - 宿主集成使用公开的目录访问门 `working-directory/access` 事件和 `systemPrompt.section` 贡献。未来 DSH 版本若改动这些 API，bundle 行会报告加载失败，而不是静默写到工作区之外。
 - 单元测试覆盖配置校验、文件夹创建、已有文件保护、同名冲突和部分失败、缓存、并发、远程/主目录/根目录/排除目录，以及提示词中英文文案。

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-28
+
+- Restores compatibility with DSH 0.4.0-rc.1 by widening `engines.dsh` to `^0.3.0-rc.4 || ^0.4.0-rc.1`.
+- No runtime behavior changes; the host-only directory hook and prompt contribution are unchanged.
+- Keeps support for DSH 0.3.0-rc.4 while adding the explicitly tested 0.4.0 release line.
+
 ## 0.1.0 — 2026-12-27
 
 - First release.
